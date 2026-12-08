@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+sqladmin
+pydantic
+email-validator
+python-jose[cryptography]
+bcrypt
+python-dotenv
+alembic
+httpx
+streamlit
